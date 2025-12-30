@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filmmaker Portfolio</title>
+    <!-- Montserrat Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Premium Filmmaker Portfolio">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">MUHAMMED ASLAN</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#work">Work</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle">☰</div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <!-- Using a sample stock video from Pexels for demonstration -->
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="video.mp4" type="video/mp4">
+            </video>
+            <div class="video-overlay"></div>
+            <div class="hero-content">
+                <h1>Visual<br>Story<br>Teller</h1>
+                <p><br>DIRECTOR / CINEMATOGRAPHER / POST-PRODUCTION
+            </div>
+        </section>
+
+        <!-- Kinetic Marquee -->
+        <div class="marquee-container">
+            <div class="marquee-content">
+                Cinematography — Direction — Editing — Visuals — Color Grading — Storytelling —
+                Cinematography — Direction — Editing — Visuals — Color Grading — Storytelling —
+            </div>
+        </div>
+
+        <section id="work" class="work-section">
+            <h2 class="section-title">Selected Works</h2>
+            <div class="slider-wrapper">
+                <div class="scroll-track">
+                    <div class="portfolio-item" onclick="window.location.href='https://youtu.be/1nQUHIHMM2I'"
+                        style="cursor: pointer;">
+                        <div class="thumbnail" style="background-image: url('identity.jpg');"></div>
+
+                        <div class="info">
+                            <h3>Identity X Tovino</h3>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" onclick="window.location.href='https://youtu.be/VDxpN3YacT0'"
+                        style="cursor: pointer;">
+                        <div class="thumbnail"
+                            style="background-image: url('https://img.youtube.com/vi/VDxpN3YacT0/maxresdefault.jpg');">
+                        </div>
+
+                        <div class="info">
+                            <h3>Dabzee - Manka</h3>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" onclick="window.location.href='https://youtu.be/ILALT8mO760'"
+                        style="cursor: pointer;">
+                        <div class="thumbnail"
+                            style="background-image: url('https://img.youtube.com/vi/ILALT8mO760/maxresdefault.jpg');">
+                        </div>
+
+                        <div class="info">
+                            <h3>Royal Enfield</h3>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" onclick="window.location.href='https://youtu.be/hvXsClha4bI'"
+                        style="cursor: pointer;">
+                        <div class="thumbnail" style="background-image: url('thumb_slide_4_v2.jpg');">
+                        </div>
+
+                        <div class="info">
+                            <h3>Max X Kitcha Sudheep</h3>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" onclick="window.location.href='https://youtu.be/yfMSAsjY8wU'"
+                        style="cursor: pointer;">
+                        <div class="thumbnail" style="background-image: url('thumb_slide_5.jpg');">
+                        </div>
+
+                        <div class="info">
+                            <h3>Nunakkuzhi Promotion</h3>
+                        </div>
+                    </div>
+                    <div class="portfolio-item"
+                        onclick="window.location.href='https://youtu.be/2peKYyRZ1Bs?si=z6kVv7yZkWBogrrY'"
+                        style="cursor: pointer;">
+                        <div class="thumbnail"
+                            style="background-image: url('https://img.youtube.com/vi/2peKYyRZ1Bs/maxresdefault.jpg');">
+                        </div>
+
+                        <div class="info">
+                            <h3>Cyber Punk</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-nav">
+                    <button class="nav-btn prev-btn">←</button>
+                    <button class="nav-btn next-btn">→</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Global Reach Section -->
+        <section class="clients-section">
+            <h2 class="section-title">Global Reach</h2>
+            <div class="clients-list">
+                <p>WORKING WITH CLIENTS FROM:</p>
+                <div class="country-grid">
+                    <span>AUSTRALIA</span>
+                    <span>GERMANY</span>
+                    <span>BAHRAIN</span>
+                    <span>DUBAI</span>
+                    <span>SAUDI</span>
+                    <span>INDIA</span>
+                    <span>QATAR</span>
+                    <span>ARMENIA</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="floating-gallery"></div>
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>I’m Aslan, a professional video creator and visual artist with over 4 years of experience in
+                    advertising, promotion, and brand storytelling. I specialize in planning, shooting, and delivering
+                    high-quality visual content that helps brands communicate clearly, connect emotionally, and convert
+                    effectively.</p>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2 class="section-title">Let's Roll</h2>
+            <div class="clapboard-container">
+                <div class="clapboard">
+                    <div class="clapboard-top">
+                        <div class="hinge"></div>
+                        <div class="stripes"></div>
+                    </div>
+                    <div class="clapboard-body">
+                        <div class="field-row">
+                            <div class="field-group">
+                                <span class="label">PROD.</span>
+                                <span class="value">CONTACT NOW</span>
+                            </div>
+                            <div class="field-group">
+                                <span class="label">SCENE</span>
+                                <span class="value">01</span>
+                            </div>
+                            <div class="field-group">
+                                <span class="label">TAKE</span>
+                                <span class="value">01</span>
+                            </div>
+                        </div>
+
+                        <div class="info-block">
+                            <span class="label">DIRECTOR</span>
+                            <span class="value main-name">HIT ME UP!</span>
+                        </div>
+
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <span class="label">EMAIL</span>
+                                <a href="mailto:mohdaslanpk@gmail.com" class="value">mohdaslanpk@gmail.com</a>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">PHONE</span>
+                                <a href="tel:+917034314347" class="value">+91 7034314347</a>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://wa.me/+917034314347" target="_blank">WHATSAPP</a>
+                            <a href="https://www.linkedin.com/in/muhammed-aslan-961340220?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
+                                target="_blank">LINKEDIN</a>
+                            <a href="https://www.instagram.com/mr_po10/?hl=en" target="_blank">INSTAGRAM</a>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 MUHAMMED ASLAN. All rights reserved.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
